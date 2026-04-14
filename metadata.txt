@@ -1,0 +1,24 @@
+# This file contains metadata for your plugin.
+# This file should be included when you package your plugin.
+
+[general]
+name=GPX- Farm Data Integrator
+qgisMinimumVersion=3.0
+description=This plug-in is used for PCIC in handling its gpx data integration.
+version=1.0
+author=Dave Gepalago
+email=davegepalago@gmail.com
+about=Automates the batch import, geometry conversion, and attribute parsing of GPX track files. It transforms raw field data into clean, polygon-based layers by extracting metadata directly from filenames and merging them with external CSV records. Eliminate manual data entry and standardize the workflow between field data collection and administrative databases.
+
+tracker=https://github.com/davegepalago02-ai/gpx-farm_data_integrator/issues
+repository=https://github.com/davegepalago02-ai/gpx-farm_data_integrator
+
+# Recommended items:
+hasProcessingProvider=yes
+tags=python, gpx, automation, farm, join
+homepage=http://homepage
+category=Analysis
+icon=icon.png
+experimental=False
+deprecated=False
+server=False
