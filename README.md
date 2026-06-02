@@ -13,7 +13,7 @@
 - **📐 Geometry Transformation**: Robust conversion of GPX tracks/routes into clean, valid polygons.
 - **🔍 Smart ID Matching**: 
   - **PPI**: Automatically extracts IDs from filenames (e.g., `..._PARTID_...`) and matches with `FARMID` in the CSV.
-  - **DA**: Uses the filename directly to match with `GEOREF ID` in the CSV.
+  - **DA**: Uses the filename directly to match with `Georef ID` in the CSV.
 - **🛠 Robust Parsing**: Intelligent scanning of GPX layers (tracks, routes, and nested sublayers) to ensure no data is missed, even with varied collection devices.
 - **📊 Seamless Join**: Merges technical field data with farmer information from your master CSV file.
 
