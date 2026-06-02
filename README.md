@@ -21,13 +21,9 @@
 
 ## 🛠 Installation
 
-1. **GitHub Clone**:
-   ```bash
-   cd %USERPROFILE%\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins
-   git clone https://github.com/davegepalago02-ai/gpx-farm_data_integrator data_joiner
-   ```
-2. **Reload QGIS**: Restart QGIS or use the **Plugin Reloader** to activate.
-3. **Open Processing Toolbox**: Find the tool under `Link GPX and Farm Data` > `GPX Farm Data Integrator`.
+1. **Download ZIP file**:Click the green Code button (or Clone button). Click download zip.
+3. **QGIS**: Open Plugin tab.Click Manage and Install Plugin, and Select Install from ZIP. Load the downloaded zip folder, click install Plugin.
+4. **Open Processing Toolbox**: Find the tool under `Link GPX and Farm Data` > `GPX Farm Data Integrator`.
 
 ---
 
@@ -39,7 +35,7 @@ Organize your GPX data into separate folders (e.g., one for PPI data and one for
 ### 2. Prepare your CSV
 Ensure your master CSV contains the following columns for matching:
 - `FARMID` (for matching PPI files)
-- `GEOREF ID` (for matching DA files)
+- `Georef ID` (for matching DA files)
 
 ### 3. Run the Integrator
 - **Select PPI GPX Folder**: (Optional) Folder containing PPI-style GPX files.
