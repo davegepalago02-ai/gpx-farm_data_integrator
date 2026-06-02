@@ -49,7 +49,7 @@ Ensure your master CSV contains the following columns for matching:
 
 - **Author**: Dave Gepalago
 - **Email**: davegepalago@gmail.com
-- **Minimum QGIS Version**: 3.0
+- **Minimum QGIS Version**: 4.0
 - **Category**: Analysis / Agriculture
 
 ## ⚖️ License
